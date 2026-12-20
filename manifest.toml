@@ -7,7 +7,7 @@ name = "Terraforming Mars "
 description.en = "Implementation of Terraforming Mars board game"
 description.fr = "Implementation du jeu de plateau Terraforming Mars"
 
-version = "2026.12.13~ynh1"
+version = "2026.12.19~ynh1"
 
 maintainers = ["Thovi98"]
 
@@ -46,8 +46,8 @@ ram.runtime = "50M"
     [resources.sources]
 
       [resources.sources.main]
-        url = "https://github.com/terraforming-mars/terraforming-mars/archive/c541a5f5c62e5ee4477b92e541d2ed9c5f512bd9.tar.gz"
-        sha256 = "356db4a98b9eeae9133efa39874c5a9d228d346f5384ab29ece0d7f37fec8dae"
+        url = "https://github.com/terraforming-mars/terraforming-mars/archive/b27833656df8b781a9e5010c6b7c7b7594dc2a3b.tar.gz"
+        sha256 = "8d2aff2ef8c0b2eed40c3e5d7abd47ac663ce85b12234519e7f24ad48763c857"
         in_subdir = true
         autoupdate.strategy = "latest_github_commit"
    
